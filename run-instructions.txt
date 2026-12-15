@@ -1,0 +1,29 @@
+ATTENDANCE PORTAL — RUN GUIDE
+
+1) Create PostgreSQL database:
+   CREATE DATABASE attendance_portal;
+   (Run in pgAdmin Query Tool or psql.)
+
+2) Backend:
+   cd attendance-portal/server
+   Copy .env.example to .env and replace YOUR_PASSWORD, plus set a long JWT_SECRET.
+   npm install
+   npm run db:init
+   npm run seed
+   npm run dev
+
+3) Frontend in a second terminal:
+   cd attendance-portal/client
+   npm install
+   npm run dev
+
+4)cd client 
+  npm run dev
+  
+  cd server
+  npm run dev
+
+5) Open http://localhost:5173
+
+Demo HR: admin@attendance.local / Admin@123
+Demo Employee: testuser@gmail.com / saga@2005
