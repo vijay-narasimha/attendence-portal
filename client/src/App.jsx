@@ -11,7 +11,7 @@ import {
 } from 'lucide-react';
 
 
-const API = 'http://localhost:5000/api';
+const API = 'https://attendence-portal-dfkb.onrender.com/api';
 
 const navAdmin = [
   ['Dashboard', LayoutDashboard], ['Employees', Users],
