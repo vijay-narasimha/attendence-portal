@@ -15,7 +15,7 @@ import {
   Mail,
 } from 'lucide-react';
 import cloverLogo from '../assets/clover.png';
-import './Login.css';
+import './login.css';
 
 const services = [
   { label: 'Web Development', icon: Code2 },
